@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reptans"
+dynamic = ["version"]
+description = "See which AI bots and crawlers read your website, which pages, and which of them are fake."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["access-log", "nginx", "apache", "caddy", "crawler", "gptbot", "claudebot", "ngxtop"]
+
+[project.urls]
+Homepage = "https://github.com/ochinimus/reptans"
+
+[project.scripts]
+reptans = "reptans:main"
+
+[tool.setuptools]
+py-modules = ["reptans"]
+
+[tool.setuptools.dynamic]
+version = { attr = "reptans.__version__" }
