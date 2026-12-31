@@ -1,3 +1,5 @@
+[![by ochinimus](https://img.shields.io/badge/by-ochinimus-FF5A4F?style=for-the-badge&labelColor=2B0F2E)](https://ochinimus.app)
+
 # reptans
 
 See which AI bots and crawlers read your website, which pages they read, and which of them are fake.
