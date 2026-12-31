@@ -51,8 +51,6 @@ ssh server cat /var/log/nginx/access.log | reptans -
 
 `--by` takes bot, company, purpose, path, ip, status, host, day or agent. `--where` takes any SQLite condition over ip, time, day, method, path, status, bytes, referer, agent, host, bot, company, purpose and check_ (yes, fake, unknown). `--all` counts visitors too.
 
-![The page written by --html](docs/report.png)
-
 ## Logs it reads
 
 nginx and Apache (combined and common), nginx JSON, Caddy, Traefik JSON, Cloudflare Logpush. It finds out which one by itself. For your own nginx format, pass the string from `log_format`:
